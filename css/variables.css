@@ -1,0 +1,18 @@
+:root {
+  --bg-primary: #060608;
+  --bg-surface: #0d0d11;
+  --bg-surface-hover: #14141a;
+  --border-subtle: rgba(255, 255, 255, 0.12);
+  --border-red: rgba(229, 9, 20, 0.55);
+
+  --text-primary: #f4f3ef;
+  --text-secondary: #9898a6;
+  --accent: #e50914;
+  --accent-bright: #ff1e1e;
+
+  --font-display: 'Anton', sans-serif;
+  --font-body: 'Space Grotesk', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --container-width: 1240px;
+}

@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MUHAMMAD GHAZALI — Systems, Creative Direction & Portfolio '26</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div class="scroll-progress-bar" id="scroll-progress-bar"></div>
+  <div class="noise-overlay"></div>
+  <div class="cursor-dot" id="cursor-dot"></div>
+  <div class="cursor-pill" id="cursor-pill">EXPLORE</div>
+
+  <!-- Lightbox Modal untuk Preview Foto & Desain ukuran penuh -->
+  <div class="lightbox-modal" id="lightbox-modal">
+    <button class="lightbox-close" id="lightbox-close" data-sound="click">TUTUP [ESC] ✕</button>
+    <img src="" alt="Design Preview" id="lightbox-img" />
+    <p id="lightbox-caption"></p>
+  </div>
+
+  <!-- Top Navigation -->
+  <header class="navbar">
+    <a href="#cover" class="brand-logo magnetic-btn" data-sound="hover">GHAZALI</a>
+    
+    <nav class="nav-links">
+      <a href="#staff-pass" data-sound="hover">PASS // CV</a>
+      <a href="#creative-vault" data-sound="hover">DESIGN & EVENTS</a>
+      <a href="#github-works" data-sound="hover">GITHUB & CODE</a>
+      <a href="#ambassador" data-sound="hover">TANJIDOR BA</a>
+      <a href="#off-duty" data-sound="hover">MUSIC & HOBBIES</a>
+      <a href="#" id="nav-wa-btn" target="_blank" rel="noopener" data-sound="click">LET'S WORK ↗</a>
+    </nav>
+
+    <div class="nav-right">
+      <button id="sfx-badge" class="sound-btn active magnetic-btn" onclick="window.soundEngine.init(); window.soundEngine.playClick();">
+        <span class="sound-bars"><i></i><i></i><i></i></span>
+        <span id="sfx-status-text">CLICK ANYWHERE FOR SFX</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="smooth-wrapper">
+    <div id="smooth-content">
+
+      <!-- STAGE 1: BESSINSKI FULL-BLEED LAYERED COVER -->
+      <section class="bessinski-cover" id="cover">
+        <div class="cover-spotlight" id="cover-spotlight"></div>
+
+        <div class="cover-bg-layer" id="cover-bg">
+          <img src="assets/profile.jpg" alt="Ghazali Cover Background" />
+          <div class="cover-red-wash"></div>
+        </div>
+
+        <div class="cover-center-frame" id="cover-frame" data-cursor="SCROLL DOWN ↓">
+          <img src="assets/profile.jpg" alt="Muhammad Ghazali" id="cover-frame-img" />
+          <div class="frame-vignette"></div>
+        </div>
+
+        <div class="cover-typography" id="cover-title">
+          <h1 class="giant-title scramble-text" data-text="MUHAMMAD GHAZALI">MUHAMMAD GHAZALI</h1>
+          <div class="cover-submeta">
+            <span>DIR. JEJE // SYSTEMS & CREATIVE</span>
+            <span class="blink-rec">● REC 2026</span>
+            <span>SURABAYA, INDONESIA</span>
+          </div>
+        </div>
+
+        <div class="cover-dock">
+          <div class="dock-thumb active" data-filter-mode="crimson" data-sound="click" data-cursor="SCENE 01">
+            <img src="assets/profile.jpg" alt="Scene 1" />
+            <span>01</span>
+          </div>
+          <div class="dock-thumb" data-filter-mode="noir" data-sound="click" data-cursor="SCENE 02">
+            <img src="assets/profile.jpg" alt="Scene 2" style="filter: grayscale(1) contrast(1.4);" />
+            <span>play</span>
+          </div>
+          <div class="dock-thumb" data-filter-mode="thermal" data-sound="click" data-cursor="SCENE 03">
+            <img src="assets/profile.jpg" alt="Scene 3" style="filter: hue-rotate(320deg) saturate(2.5);" />
+            <span>03</span>
+          </div>
+        </div>
+
+        <div class="cover-scroll-cue" id="scroll-prompt">
+          <span>[ SCROLL TO ENTER ↓ ]</span>
+        </div>
+      </section>
+
+      <!-- VELOCITY KINETIC MARQUEE -->
+      <div class="kinetic-marquee-wrap">
+        <div class="kinetic-marquee-track" id="kinetic-track">
+          <span>SYSTEMS ARCHITECTURE</span><i>✦</i>
+          <span>CREATIVE DIRECTION</span><i>✦</i>
+          <span>EVENT LEADERSHIP</span><i>✦</i>
+          <span>VISUAL PHOTOGRAPHY</span><i>✦</i>
+          <span>FUTSAL • VOLLEYBALL • RUNNING</span><i>✦</i>
+          <span>YOUTUBE LATE-NIGHT R&B & INDIE ROTATION</span><i>✦</i>
+          <span>SYSTEMS ARCHITECTURE</span><i>✦</i>
+          <span>CREATIVE DIRECTION</span><i>✦</i>
+          <span>EVENT LEADERSHIP</span><i>✦</i>
+          <span>VISUAL PHOTOGRAPHY</span><i>✦</i>
+          <span>FUTSAL • VOLLEYBALL • RUNNING</span><i>✦</i>
+          <span>YOUTUBE LATE-NIGHT R&B & INDIE ROTATION</span><i>✦</i>
+        </div>
+      </div>
+
+      <!-- STAGE 2: SEIFRINAT HEAT-SENSITIVE STAFF PASS & FULL CV LEDGER -->
+      <section class="dossier-section" id="staff-pass">
+        <div class="container dossier-grid">
+          
+          <div class="pass-column">
+            <svg class="lanyard-svg" viewBox="0 0 260 95" fill="none">
+              <path d="M20 0 L130 82 L240 0" stroke="#e50914" stroke-width="2.5"/>
+              <rect x="116" y="74" width="28" height="12" rx="3" stroke="#e50914" stroke-width="2" fill="#070709"/>
+            </svg>
+
+            <div class="staff-pass-card" id="staff-pass-card" data-sound="card">
+              <div class="pass-slot"></div>
+              <div class="pass-header">
+                <span>GJ-2026/27 • STAFF PASS</span>
+                <span># 0001</span>
+              </div>
+
+              <div class="pass-body">
+                <div class="heat-photo-wrap" id="heat-photo-wrap" data-cursor="GOSOK FOTO INI!">
+                  <img src="assets/profile.jpg" alt="Ghazali Pass Photo" class="heat-base-img" />
+                  <canvas id="heat-canvas"></canvas>
+                </div>
+
+                <div class="pass-details">
+                  <h2 class="pass-name">Muhammad<br>Ghazali</h2>
+                  <p class="pass-role">SYSTEM ANALYST • CREATIVE DIRECTOR & BA</p>
+
+                  <div class="pass-specs">
+                    <div class="spec-row">
+                      <span class="spec-key">BASE</span>
+                      <span class="spec-val">SURABAYA • ID (ORIGIN: SUMBAR)</span>
+                    </div>
+                    <div class="spec-row">
+                      <span class="spec-key">CAMPUS</span>
+                      <span class="spec-val">S1 SISTEM INFORMASI — TELKOM UNIVERSITY KAMPUS SURABAYA</span>
+                    </div>
+                    <div class="spec-row">
+                      <span class="spec-key">ACTIVE</span>
+                      <span class="spec-val">WAKADEP MEDIA KREATIF IMAMI '26/27</span>
+                    </div>
+                    <div class="spec-row">
+                      <span class="spec-key">AWARDS</span>
+                      <span class="spec-val">3 HONORS, 2024–2026</span>
+                    </div>
+                    <div class="spec-row">
+                      <span class="spec-key">STATUS</span>
+                      <span class="spec-val highlight-red">● OPEN: COLLAB & PROJECTS</span>
+                    </div>
+                  </div>
+
+                  <p class="heat-instruction">
+                    * RUB THE PHOTO: THE INK IS HEAT-SENSITIVE
+                  </p>
+                </div>
+              </div>
+
+              <div class="pass-footer">
+                <div class="barcode"></div>
+                <button id="reset-ink-btn" class="reset-ink-btn" data-sound="click">RESET INK ↺</button>
+              </div>
+            </div>
+
+            <p class="dossier-bio">
+              Menggabungkan rekayasa perangkat lunak, kepemimpinan organisasi daerah dan kampus, fotografi event, serta arahan visual kreatif.
+            </p>
+
+            <div class="dossier-actions">
+              <a href="https://github.com/Ghazali20" target="_blank" class="btn-red magnetic-btn" data-sound="hover">GITHUB ↗</a>
+              <a href="https://www.instagram.com/mghazalii_/?hl=en" target="_blank" class="btn-outline magnetic-btn" data-sound="hover">INSTAGRAM ↗</a>
+              <a href="https://www.tiktok.com/@mghazali_75?is_from_webapp=1&sender_device=pc" target="_blank" class="btn-outline magnetic-btn" data-sound="hover">TIKTOK ↗</a>
+              <a href="https://www.linkedin.com/in/muhammad-ghazali-73a32936b/" target="_blank" class="btn-outline magnetic-btn" data-sound="hover">LINKEDIN ↗</a>
+            </div>
+          </div>
+
+          <div class="ledger-column">
+            <div class="ledger-group">
+              <div class="ledger-label">ORGANIZATIONAL, LEADERSHIP & CREATIVE ROLES</div>
+              
+              <div class="ledger-row" data-sound="hover">
+                <span class="l-year">2026/2027</span>
+                <div class="l-info">
+                  <strong>IMAMI SURABAYA (IKATAN MAHASISWA MINANG)</strong>
+                  <span>WAKIL KEPALA DEPARTEMEN (WAKADEP) DIVISI MEDIA KREATIF</span>
+                </div>
+              </div>
+
+              <div class="ledger-row" data-sound="hover">
+                <span class="l-year">2026—SEKARANG</span>
+                <div class="l-info">
+                  <strong>TANJIDOR — TELKOM UNIVERSITY SURABAYA</strong>
+                  <span>BRAND AMBASSADOR TELKOM UNIVERSITY SURABAYA 2026</span>
+                </div>
+              </div>
+
+              <div class="ledger-row" data-sound="hover">
+                <span class="l-year">2026</span>
+                <div class="l-info">
+                  <strong>PKKMB TELKOM UNIVERSITY SURABAYA 2026</strong>
+                  <span>KOORDINATOR DIVISI PDD (PUBLIKASI, DOKUMENTASI & DESIGN)</span>
+                </div>
+              </div>
+
+              <div class="ledger-row" data-sound="hover">
+                <span class="l-year">29 NOV 2026</span>
+                <div class="l-info">
+                  <strong>SURIANG 2026 (FESTIVAL BUDAYA SUMATERA)</strong>
+                  <span>WAKIL KETUA PELAKSANA</span>
+                </div>
+              </div>
+
+              <div class="ledger-row" data-sound="hover">
+                <span class="l-year">2025—2026</span>
+                <div class="l-info">
+                  <strong>KELUARGA MAHASISWA SUMATERA (KMS)</strong>
+                  <span>WAKIL KETUA UMUM 2026 (SELESAI & SERTIJAB NOV 2026) • MC FIRST GATHERING • DIVISI PDD FESTIVAL BUDAYA SUMATERA 2025 • DIVISI ACARA VOLUNTEER KMS</span>
+                </div>
+              </div>
+
+              <div class="ledger-row" data-sound="hover">
+                <span class="l-year">2025—2026</span>
+                <div class="l-info">
+                  <strong>BEM KEMA TELKOM UNIVERSITY SURABAYA</strong>
+                  <span>KOORDINATOR PDD RUNBAYA FEST 2026 • MC DIKLAT PKKMB DEWANGKARA MAETALA 2025 • DIVISI ACARA & MC PIM TUS 2025 • DIVISI ACARA INNOVATE FEST 2025 • DIVISI HUMAS BEM GOES TO DESA</span>
+                </div>
+              </div>
+
+              <div class="ledger-row" data-sound="hover">
+                <span class="l-year">2025</span>
+                <div class="l-info">
+                  <strong>SEJUTACITA IMPACT GENERATION 2025</strong>
+                  <span>BRAND AMBASSADOR PART OF IMPACT GENERATION SEJUTACITA BATCH 1</span>
+                </div>
+              </div>
+
+              <div class="ledger-row" data-sound="hover">
+                <span class="l-year">2022—2024</span>
+                <div class="l-info">
+                  <strong>OSIS SMAN 3 SUMATERA BARAT</strong>
+                  <span>KOORDINATOR DIVISI BELA NEGARA (PERIODE 2) • ANGGOTA DIVISI BELA NEGARA (PERIODE 1) • KETUA PELAKSANA SUMPAH PEMUDA & HARI KEBANGKITAN NASIONAL</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="ledger-group">
+              <div class="ledger-label">SELECTED AWARDS & HONORS</div>
+              
+              <div class="ledger-row" data-sound="hover">
+                <span class="l-year">2025</span>
+                <div class="l-info">
+                  <strong>TOP 154 DELEGASI GLOBAL CAREERS</strong>
+                  <span>SEJUTACITA — SINGAPURA</span>
+                </div>
+              </div>
+
+              <div class="ledger-row" data-sound="hover">
+                <span class="l-year">2025</span>
+                <div class="l-info">
+                  <strong>TOP 78 PERSONAL ESSAY COMPETITION</strong>
+                  <span>INDONESIA MENGABDI CHAPTER 1 — LABUAN BAJO</span>
+                </div>
+              </div>
+
+              <div class="ledger-row" data-sound="hover">
+                <span class="l-year">2024/2025</span>
+                <div class="l-info">
+                  <strong>BEST STAF MUDA BEM KEMA</strong>
+                  <span>TELKOM UNIVERSITY SURABAYA — KABINET PROGRESIF</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="sheet-footer">
+              <span>SHEET 01 / 06</span>
+              <span class="creative-tools-dock">
+                <span class="mini-tool-chip" data-sound="hover">◆ FIGMA</span>
+                <span class="mini-tool-chip" data-sound="hover">◈ LIGHTROOM</span>
+                <span class="mini-tool-chip" data-sound="hover">✂ CAPCUT</span>
+                <span class="mini-tool-chip" data-sound="hover">⚙ LARAVEL &amp; DOCKER</span>
+              </span>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- STAGE 3: LAGOON PARK STYLE INTERACTIVE STACKING SHOWCASE -->
+      <section class="stack-showcase" id="creative-vault">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-num">SHEET 02 // VISUAL DIRECTION, PHOTOGRAPHY & EVENTS</span>
+            <h2 class="section-title scramble-text" data-text="DESIGN & LEADERSHIP ARCHIVE">DESIGN & LEADERSHIP ARCHIVE</h2>
+          </div>
+
+          <div class="stack-cards-wrapper">
+            <!-- Card 1: PKKMB 2026 -->
+            <article class="stack-card" data-sound="card">
+              <div class="stack-info">
+                <div class="stack-meta">
+                  <span>01 / KOORDINATOR DIVISI PDD</span>
+                  <span>2026</span>
+                </div>
+                <h3>PKKMB Dewangkara Maetala 2026</h3>
+                <p>
+                  Menangani kebutuhan desain visual utama untuk penyambutan mahasiswa baru Telkom University Surabaya: mulai dari grid feeds Instagram (<strong>@pkkmb.telusurabaya2026</strong>), desain <strong>Lanyard & ID Card</strong>, kostum pakaian panitia (<strong>Korsa</strong>), <strong>Jurnal Penugasan Mahasiswa Baru</strong>, hingga membantu kebutuhan desain dari divisi lain.
+                </p>
+                <div class="stack-tags">
+                  <span>IG Grid System</span><span>Korsa Apparel</span><span>ID Card & Lanyard</span><span>Jurnal Penugasan Maba</span>
+                </div>
+                <div class="stack-actions">
+                  <a href="https://www.instagram.com/pkkmb.telusurabaya2026/?hl=en" target="_blank" class="btn-red magnetic-btn" data-sound="click">INSTAGRAM PKKMB 2026 ↗</a>
+                </div>
+              </div>
+
+              <div class="stack-visuals">
+                <div class="visual-slot main-slot" data-lightbox="assets/pkkmb-feeds.jpg" data-caption="Instagram Grid & Countdown Campaign — PKKMB Dewangkara Maetala 2026" data-cursor="ZOOM PREVIEW">
+                  <img src="assets/pkkmb-feeds.jpg" alt="PKKMB 2026 Feeds" onerror="this.parentElement.classList.add('fallback-box')" />
+                  <span class="slot-tag">IG GRID SYSTEM</span>
+                </div>
+                <div class="visual-sub-grid">
+                  <div class="visual-slot main-slot" data-lightbox="assets/pkkmb-atribut.png" data-caption="Atribut & Perlengkapan Mahasiswa Baru — PKKMB 2026" data-cursor="ZOOM PREVIEW">
+                    <img src="assets/pkkmb-atribut.png" alt="Atribut Perlengkapan" onerror="this.parentElement.classList.add('fallback-box')" />
+                    <span class="slot-tag">ATRIBUT, KORSA & LANYARD</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 2: Festival Budaya Sumatera 2025 -->
+            <article class="stack-card" data-sound="card">
+              <div class="stack-info">
+                <div class="stack-meta">
+                  <span>02 / DIVISI PDD (DESIGN & BRANDING)</span>
+                  <span>2025</span>
+                </div>
+                <h3>Festival Budaya Sumatera 2025</h3>
+                <p>
+                  Fokus pada pengerjaan aset desain dan publikasi acara budaya Keluarga Mahasiswa Sumatera 2025: merancang <strong>Stage Backdrop Utama</strong>, <strong>Welcome Banner</strong>, serta kebutuhan <strong>ID Card & Lanyard</strong> panitia.
+                </p>
+                <div class="stack-tags">
+                  <span>Stage Backdrop</span><span>Event Banner</span><span>ID Card & Lanyard</span><span>Figma</span>
+                </div>
+              </div>
+
+              <div class="stack-visuals single-visual">
+                <div class="visual-slot main-slot" data-lightbox="assets/fesbud-banner.jpg" data-caption="Stage Backdrop & Banner System — Festival Budaya Keluarga Mahasiswa Sumatera 2025" data-cursor="ZOOM PREVIEW">
+                  <img src="assets/fesbud-banner.jpg" alt="Fesbud Sumatera 2025" onerror="this.parentElement.classList.add('fallback-box')" />
+                  <span class="slot-tag">BACKDROP & BANNER SYSTEM</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 3: Halloween Event Photography & Editing — Merci Cafe -->
+            <article class="stack-card" data-sound="card">
+              <div class="stack-info">
+                <div class="stack-meta">
+                  <span>03 / FREELANCE PHOTOGRAPHY & COLOR GRADING</span>
+                  <span>2026</span>
+                </div>
+                <h3>Halloween Event — Merci Cafe</h3>
+                <p>
+                  Proyek eksternal dokumentasi fotografi dan penyuntingan visual (<em>color grading</em> & <em>retouching</em>) pada acara bertema <strong>Halloween</strong> di <strong>Merci Cafe</strong> (<strong>@mercicafe.id</strong>), menangkap atmosfer malam dan ekspresi pengunjung dengan nuansa sinematik.
+                </p>
+                <div class="stack-tags">
+                  <span>Event Photography</span><span>Adobe Lightroom</span><span>Color Grading</span><span>Visual Editing</span>
+                </div>
+                <div class="stack-actions" style="display: flex; gap: 0.7rem; flex-wrap: wrap;">
+                  <a href="https://www.instagram.com/p/DfcRyZwGj2I/" target="_blank" class="btn-red magnetic-btn" data-sound="click">LIHAT HASIL FOTO DI IG ↗</a>
+                  <a href="https://www.instagram.com/mercicafe.id/?hl=en" target="_blank" class="btn-outline magnetic-btn" data-sound="click">@MERCICAFE.ID ↗</a>
+                </div>
+              </div>
+
+              <div class="stack-visuals single-visual">
+                <div class="visual-slot main-slot" data-lightbox="assets/merci-halloween.jpg" data-caption="Halloween Event Photography & Lightroom Color Grading — Merci Cafe (@mercicafe.id)" data-cursor="ZOOM PREVIEW">
+                  <img src="assets/merci-halloween.jpg" alt="Halloween Merci Cafe" onerror="this.parentElement.classList.add('fallback-box')" />
+                  <span class="slot-tag">HALLOWEEN SESSION • LIGHTROOM</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 4: SURIANG 2026 -->
+            <article class="stack-card" data-sound="card">
+              <div class="stack-info">
+                <div class="stack-meta">
+                  <span>04 / WAKIL KETUA PELAKSANA</span>
+                  <span>29 NOV 2026</span>
+                </div>
+                <h3>SURIANG 2026 — Festival Budaya Sumatera</h3>
+                <p>
+                  Mengemban tanggung jawab manajerial dan koordinasi lintas divisi sebagai <strong>Wakil Ketua Pelaksana</strong> dalam gelaran Festival Budaya Sumatera <strong>SURIANG 2026</strong>, yang telah sukses diselenggarakan pada <strong>29 November 2026</strong>.
+                </p>
+                <div class="stack-tags">
+                  <span>Wakil Ketua Pelaksana</span><span>Event Operations</span><span>29 Nov 2026</span>
+                </div>
+                <div class="stack-actions">
+                  <a href="https://www.instagram.com/suriang.festival/?hl=en" target="_blank" class="btn-red magnetic-btn" data-sound="click">INSTAGRAM @SURIANG.FESTIVAL ↗</a>
+                </div>
+              </div>
+
+              <div class="stack-visuals single-visual">
+                <div class="visual-slot main-slot" data-lightbox="assets/suriang-2026.jpg" data-caption="SURIANG 2026 — Wakil Ketua Pelaksana Festival Budaya Sumatera (29 Nov 2026)" data-cursor="ZOOM PREVIEW">
+                  <img src="assets/suriang-2026.jpg" alt="SURIANG 2026" onerror="this.parentElement.classList.add('fallback-box')" />
+                  <span class="slot-tag">SURIANG 2026 • WAKIL KETUA PELAKSANA</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 5: IMAMI Surabaya 2026/2027 -->
+            <article class="stack-card" data-sound="card">
+              <div class="stack-info">
+                <div class="stack-meta">
+                  <span>05 / WAKADEP MEDIA KREATIF</span>
+                  <span>2026 / 2027</span>
+                </div>
+                <h3>IMAMI Surabaya — Media Kreatif</h3>
+                <p>
+                  Melanjutkan kontribusi kreatif di tingkat ikatan mahasiswa daerah kota Surabaya sebagai <strong>Wakil Kepala Departemen (Wakadep) Divisi Media Kreatif</strong> untuk periode kepengurusan baru <strong>2026/2027</strong>.
+                </p>
+                <div class="stack-tags">
+                  <span>Wakadep Media Kreatif</span><span>Figma & CapCut</span><span>Kepengurusan 2026/2027</span>
+                </div>
+                <div class="stack-actions">
+                  <a href="https://www.instagram.com/imami_sby/?hl=en" target="_blank" class="btn-red magnetic-btn" data-sound="click">INSTAGRAM @IMAMI_SBY ↗</a>
+                </div>
+              </div>
+
+              <div class="stack-visuals single-visual">
+                <div class="visual-slot main-slot" data-lightbox="assets/imami-sby.jpg" data-caption="IMAMI Surabaya 2026/2027 — Wakadep Divisi Media Kreatif" data-cursor="ZOOM PREVIEW">
+                  <img src="assets/imami-sby.jpg" alt="IMAMI Surabaya" onerror="this.parentElement.classList.add('fallback-box')" />
+                  <span class="slot-tag">IMAMI SURABAYA • 2026/2027</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- STAGE 4: LIVE GITHUB REPOSITORY TRACKER (@Ghazali20) -->
+      <section class="github-section" id="github-works">
+        <div class="container">
+          <div class="section-header flex-between">
+            <div>
+              <span class="section-num">SHEET 03 // LIVE CODE & REPOSITORIES</span>
+              <h2 class="section-title scramble-text" data-text="GITHUB // @GHAZALI20">GITHUB // @GHAZALI20</h2>
+            </div>
+            <a href="https://github.com/Ghazali20?tab=overview&from=2026-11-01&to=2026-11-30" target="_blank" class="btn-red magnetic-btn" data-sound="click" data-cursor="GITHUB PROFILE">
+              BUKA PROFIL GITHUB ↗
+            </a>
+          </div>
+
+          <div class="github-status-bar">
+            <span class="pulse-dot"></span>
+            <span id="gh-sync-status">MENYINKRONKAN REPOSITORY DARI GITHUB.COM/GHAZALI20...</span>
+          </div>
+
+          <div class="repo-shelf" id="repo-grid"></div>
+        </div>
+      </section>
+
+      <!-- STAGE 5: TANJIDOR BRAND AMBASSADOR VAULT -->
+      <section class="ambassador-section" id="ambassador">
+        <div class="container">
+          <div class="section-header flex-between">
+            <div>
+              <span class="section-num">SHEET 04 // TANJIDOR BRAND AMBASSADOR 2026</span>
+              <h2 class="section-title scramble-text" data-text="CAMPAIGN & REELS ARCHIVE">CAMPAIGN & REELS ARCHIVE</h2>
+            </div>
+            <div class="filter-tabs" id="ba-filters">
+              <button class="filter-btn active" data-filter="all" data-sound="click">ALL (12)</button>
+              <button class="filter-btn" data-filter="reel" data-sound="click">IG REELS (8)</button>
+              <button class="filter-btn" data-filter="post" data-sound="click">IG POSTS (4)</button>
+            </div>
+          </div>
+
+          <div class="ba-marquee-viewport" id="ba-marquee-viewport">
+            <div class="ba-marquee-track" id="ba-grid"></div>
+          </div>
+          <div class="ba-marquee-hint">
+            <span>◀ AUTO-SCROLLING ARCHIVE // HOVER TO PAUSE OR DRAG ▶</span>
+            <span>TANJIDOR BRAND AMBASSADOR '26</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- STAGE 6: OFF-DUTY — YOUTUBE MUSIC DECK & HOBBY SLIDESHOWS -->
+      <section class="offduty-section" id="off-duty">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-num">SHEET 05 // YOUTUBE SOUNDTRACK & ATHLETIC SLIDESHOW</span>
+            <h2 class="section-title scramble-text" data-text="AFTER HOURS & OFF-DUTY">AFTER HOURS & OFF-DUTY</h2>
+          </div>
+
+          <div class="offduty-grid">
+            <!-- KIRI: Interactive Vinyl Turntable + YouTube IFrame Player -->
+            <div class="vinyl-deck-card" data-sound="card">
+              <div class="deck-header">
+                <span class="xo-badge">YT MUSIC // HEAVY ROTATION</span>
+                <span class="deck-status" id="now-playing-label">● CLICK A TRACK TO PLAY</span>
+              </div>
+
+              <div class="turntable-stage" id="turntable-stage" data-cursor="PLAY / PAUSE" data-sound="click">
+                <div class="vinyl-disc" id="vinyl-disc">
+                  <div class="vinyl-grooves"></div>
+                  <div class="vinyl-label">
+                    <span id="vinyl-artist-tag">XO</span>
+                    <small id="vinyl-song-tag">THE WEEKND</small>
+                  </div>
+                </div>
+                <div class="tonearm" id="tonearm"></div>
+              </div>
+
+              <!-- Diisi otomatis dari js/music-config.js -->
+              <div class="track-pills" id="track-pills"></div>
+
+              <!-- YouTube Player langsung -->
+              <div class="yt-player-wrap">
+                <div id="yt-player-container"></div>
+              </div>
+            </div>
+
+            <!-- KANAN: Athletic & Hobby Cards dengan Multi-Photo Slideshow -->
+            <div class="hobbies-column">
+              <div class="hobby-intro">
+                <span class="ledger-label" style="border:none; padding:0; margin-bottom:0.4rem;">PHYSICAL & OUTDOOR ACTIVITIES (AUTO-SLIDESHOW)</span>
+                <p>Di luar layar laptop dan desain event, keseimbangan energi dijaga lewat olahraga tim dan lari santai. Klik foto untuk memperbesar atau ganti slide.</p>
+              </div>
+
+              <div class="hobby-cards">
+                <!-- Hobby 1: Futsal Slideshow -->
+                <div class="hobby-card holo-card" data-sound="card">
+                  <div class="hobby-slideshow" id="slideshow-futsal" data-sport="futsal" data-caption="Futsal Match — SISFOUR & Campus Court" data-cursor="ZOOM SLIDE">
+                    <img src="assets/hobby-futsal.jpg" alt="Futsal Ghazali" class="slide-active-img" />
+                    <div class="slide-dots" id="dots-futsal"></div>
+                  </div>
+                  <div class="hobby-content">
+                    <div class="hobby-top">
+                      <h4>FUTSAL</h4>
+                      <span>TEAM & COURT</span>
+                    </div>
+                    <p>Rutin turun ke lapangan bareng teman kampus dan tim kelas—mengasah refleks cepat, kerja sama tim, dan stamina di bawah tekanan.</p>
+                  </div>
+                </div>
+
+                <!-- Hobby 2: Voli Slideshow -->
+                <div class="hobby-card holo-card" data-sound="card">
+                  <div class="hobby-slideshow" id="slideshow-voli" data-sport="voli" data-caption="Volleyball Session — Court & Sparring" data-cursor="ZOOM SLIDE">
+                    <img src="assets/hobby-voli.jpg" alt="Voli Ghazali" class="slide-active-img" />
+                    <div class="slide-dots" id="dots-voli"></div>
+                  </div>
+                  <div class="hobby-content">
+                    <div class="hobby-top">
+                      <h4>VOLLEYBALL</h4>
+                      <span>COURT & SPARRING</span>
+                    </div>
+                    <p>Bermain voli di waktu luang sebagai olahraga ritmis yang melatih koordinasi, komunikasi lapangan, dan ketepatan momentum.</p>
+                  </div>
+                </div>
+
+                <!-- Hobby 3: Jogging Slideshow -->
+                <div class="hobby-card holo-card" data-sound="card">
+                  <div class="hobby-slideshow" id="slideshow-jogging" data-sport="jogging" data-caption="Easy Jogging & Running — Surabaya" data-cursor="ZOOM SLIDE">
+                    <img src="assets/hobby-jogging.jpg" alt="Jogging Ghazali" class="slide-active-img" />
+                    <div class="slide-dots" id="dots-jogging"></div>
+                  </div>
+                  <div class="hobby-content">
+                    <div class="hobby-top">
+                      <h4>EASY JOGGING & RUNNING</h4>
+                      <span>ENDURANCE & CLEAR MIND</span>
+                    </div>
+                    <p>Lari santai untuk menyegarkan pikiran sambil mendengarkan playlist <em>The Weeknd</em> & R&B—menjaga kebugaran di sela jadwal kuliah dan kepanitiaan.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- STAGE 7: CONTACT & FOOTER -->
+      <section class="contact" id="contact">
+        <div class="container contact-box">
+          <span class="section-num">SHEET 06 // TRANSMISSION</span>
+          <h2 class="contact-headline scramble-text" data-text="READY TO BUILD & CREATE TOGETHER?" data-cursor="LET'S WORK">
+            READY TO BUILD & CREATE TOGETHER?
+          </h2>
+          <p>Berbasis di Surabaya, Indonesia — terbuka untuk kolaborasi pengembangan sistem, fotografi &amp; editing, desain visual, maupun proyek kreatif lainnya.</p>
+          
+          
+          <div class="floating-tools-orbit">
+            <div class="tool-float-badge magnetic-btn" data-sound="hover" data-cursor="UI / GRAPHIC DESIGN">
+              <span class="tool-icon-box" style="background: rgba(162, 89, 255, 0.18); color: #a259ff;">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8.5 2h3.5v7H8.5a3.5 3.5 0 1 1 0-7zm3.5 0h3.5a3.5 3.5 0 1 1 0 7H12V2zm0 7h3.5a3.5 3.5 0 1 1 0 7H12V9zm-3.5 0H12v7H8.5a3.5 3.5 0 1 1 0-7zm0 7H12v3.5a3.5 3.5 0 1 1-3.5-3.5z"/></svg>
+              </span>
+              <span>FIGMA</span>
+            </div>
+
+            <div class="tool-float-badge magnetic-btn" data-sound="hover" data-cursor="COLOR GRADING">
+              <span class="tool-icon-box" style="background: rgba(49, 168, 255, 0.18); color: #31a8ff;">Lr</span>
+              <span>LIGHTROOM</span>
+            </div>
+
+            <div class="tool-float-badge magnetic-btn" data-sound="hover" data-cursor="REELS & VIDEO">
+              <span class="tool-icon-box" style="background: rgba(255, 255, 255, 0.14); color: #ffffff;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 7l8 5-8 5V7zm16 0l-8 5 8 5V7z"/></svg>
+              </span>
+              <span>CAPCUT</span>
+            </div>
+
+            <div class="tool-float-badge magnetic-btn" data-sound="hover" data-cursor="FULLSTACK WEB">
+              <span class="tool-icon-box" style="background: rgba(255, 45, 32, 0.2); color: #ff2d20;">Lv</span>
+              <span>LARAVEL</span>
+            </div>
+
+            <div class="tool-float-badge magnetic-btn" data-sound="hover" data-cursor="CONTAINERS">
+              <span class="tool-icon-box" style="background: rgba(36, 150, 237, 0.18); color: #2496ed;">Dk</span>
+              <span>DOCKER</span>
+            </div>
+
+            <div class="tool-float-badge magnetic-btn" data-sound="hover" data-cursor="VERSION CONTROL">
+              <span class="tool-icon-box" style="background: rgba(255, 255, 255, 0.12); color: #f0f0f5;">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.53 2.87 8.37 6.84 9.73.5.09.68-.22.68-.49 0-.24-.01-.89-.01-1.74-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05A9.38 9.38 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.81-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.81 0 .27.18.59.69.49A10.27 10.27 0 0 0 22 12.26C22 6.58 17.52 2 12 2z"/></svg>
+              </span>
+              <span>GITHUB</span>
+            </div>
+          </div>
+          <div class="contact-actions">
+            <a href="#" id="contact-wa-btn" target="_blank" rel="noopener" class="btn-red magnetic-btn" data-sound="click" data-cursor="CHAT WHATSAPP">
+              WHATSAPP: LET'S WORK ↗
+            </a>
+            <a href="mailto:mhmdghzli20@gmail.com" id="send-email-btn" class="btn-outline magnetic-btn" data-sound="click" data-cursor="SEND EMAIL">
+              SEND EMAIL ↗
+            </a>
+            <button id="copy-email-btn" class="btn-outline magnetic-btn" data-sound="click">
+              COPY: mhmdghzli20@gmail.com
+            </button>
+          </div>
+
+          <footer class="footer">
+            <span>© 2026 MUHAMMAD GHAZALI (GJ). ALL RIGHTS RESERVED.</span>
+            <div class="socials">
+              <a href="https://github.com/Ghazali20" target="_blank" data-sound="hover">GITHUB</a>
+              <a href="https://www.instagram.com/mghazalii_/?hl=en" target="_blank" data-sound="hover">INSTAGRAM</a>
+              <a href="https://www.tiktok.com/@mghazali_75?is_from_webapp=1&sender_device=pc" target="_blank" data-sound="hover">TIKTOK</a>
+              <a href="https://www.linkedin.com/in/muhammad-ghazali-73a32936b/" target="_blank" data-sound="hover">LINKEDIN</a>
+            </div>
+          </footer>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+
+  <script src="js/music-config.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
