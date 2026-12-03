@@ -77,3 +77,12 @@ window.GHAZALI_MEDIA_CONFIG = {
     ]
   }
 };
+
+// Tambahkan array foto pendakian gunung (Hiking & Summits)
+window.GHAZALI_MEDIA_CONFIG.hobbyPhotos.hiking = [
+  "assets/hobby-hiking.jpg",
+  "assets/hiking-1.jpg",
+  "assets/hiking-2.jpg",
+  "assets/hiking-3.jpg",
+  "assets/profile.jpg"
+];
