@@ -14,32 +14,42 @@
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-
-  <div class="scroll-progress-bar" id="scroll-progress-bar"></div>
-  <div class="noise-overlay"></div>
-  <div class="cursor-dot" id="cursor-dot"></div>
-  <div class="cursor-pill" id="cursor-pill">EXPLORE</div>
-
-  <!-- Lightbox Modal -->
-  <div class="lightbox-modal" id="lightbox-modal">
-    <button class="lightbox-close" id="lightbox-close" data-sound="click">CLOSE [ESC] ✕</button>
-    <img src="" alt="Preview" id="lightbox-img" />
-    <video id="lightbox-video" controls playsinline style="display:none;"></video>
-    <p id="lightbox-caption"></p>
+  <!-- MONOPO CINEMATIC APERTURE OPENING -->
+  <div class="monopo-intro" id="monopo-intro" aria-hidden="true">
+    <div class="monopo-intro-inner">
+      <div class="monopo-intro-kicker">SURABAYA // ARCHIVE 2026</div>
+      <div class="monopo-intro-statement">
+        <span class="m-line"><span>ENGINEERING SYSTEMS.</span></span>
+        <span class="m-line"><span>DIRECTING VISUALS.</span></span>
+      </div>
+      <div class="monopo-intro-meter">
+        <span id="monopo-counter">000</span>
+        <span class="monopo-meter-line"><i id="monopo-meter-fill"></i></span>
+        <span>READY</span>
+      </div>
+    </div>
   </div>
 
-  <!-- Top Navigation -->
-  <header class="navbar">
-    <a href="#cover" class="brand-logo magnetic-btn" data-sound="hover">GHAZALI</a>
-    
-    <nav class="nav-links">
+  <nav class="navbar" id="main-navbar">
+    <a href="#cover" class="brand-logo" data-sound="click">GHAZALI</a>
+    <div class="nav-links">
       <a href="#staff-pass" data-sound="hover">PASS // CV</a>
-      <a href="#creative-vault" data-sound="hover">DESIGN & EVENTS</a>
-      <a href="#github-works" data-sound="hover">GITHUB & CODE</a>
+      <a href="#creative-vault" data-sound="hover">DESIGN &amp; EVENTS</a>
+      <a href="#github-works" data-sound="hover">GITHUB &amp; CODE</a>
       <a href="#ambassador" data-sound="hover">TANJIDOR BA</a>
-      <a href="#off-duty" data-sound="hover">MUSIC & HOBBIES</a>
-      <a href="#" id="nav-wa-btn" target="_blank" rel="noopener" data-sound="click">LET'S WORK ↗</a>
-    </nav>
+      <a href="#off-duty" data-sound="hover">MUSIC &amp; HOBBIES</a>
+      <a href="#summit-log" data-sound="hover">SUMMITS</a>
+      <a href="https://wa.me/6282128598690?text=Halo%20Ghazali!%20Saya%20melihat%20portofolio%20kamu%20dan%20tertarik%20untuk%20berdiskusi%20mengenai%20kolaborasi%20%2F%20project." target="_blank" rel="noopener" id="nav-wa-btn" data-sound="click">LET'S WORK ↗</a>
+    </div>
+    <div class="nav-right">
+      <a href="https://wa.me/6282128598690?text=Halo%20Ghazali!%20Saya%20melihat%20portofolio%20kamu%20dan%20tertarik%20untuk%20berdiskusi%20mengenai%20kolaborasi%20%2F%20project." target="_blank" rel="noopener" class="mobile-wa-pill" data-sound="click">LET'S WORK ↗</a>
+      <div class="lang-switch" role="group" aria-label="Language Switcher">
+        <button type="button" class="lang-btn active" data-lang="en" data-sound="click">EN</button>
+        <button type="button" class="lang-btn" data-lang="id" data-sound="click">ID</button>
+      </div>
+      <button type="button" id="sound-toggle" class="sound-btn" data-sound="click">🔇 SFX: OFF</button>
+    </div>
+  </nav>
 
     <div class="nav-right">
       <a href="https://wa.me/6282128598690?text=Halo%20Ghazali!%20Saya%20melihat%20portofolio%20kamu%20dan%20tertarik%20untuk%20berdiskusi%20mengenai%20kolaborasi%20%2F%20project." target="_blank" rel="noopener" class="mobile-wa-pill" data-sound="click">LET'S WORK ↗</a>
@@ -59,22 +69,23 @@
 
       <!-- STAGE 1: BESSINSKI FULL-BLEED LAYERED COVER -->
       <section class="bessinski-cover" id="cover">
-        <div class="cover-spotlight" id="cover-spotlight"></div>
+        <canvas id="hero-lusion-canvas"></canvas>
 
         <div class="cover-bg-layer" id="cover-bg">
           <img src="assets/profile.jpg" alt="Ghazali Cover Background" />
           <div class="cover-red-wash"></div>
         </div>
 
-        <div class="cover-center-frame" id="cover-frame" data-cursor="SCROLL DOWN ↓">
+        <div class="cover-center-frame" id="cover-frame" data-cursor="EXPLORE">
           <img src="assets/profile.jpg" alt="Muhammad Ghazali" id="cover-frame-img" />
           <div class="frame-vignette"></div>
+          <div class="frame-corner-ticks"></div>
         </div>
 
         <div class="cover-typography" id="cover-title">
-          <h1 class="giant-title scramble-text" data-text="MUHAMMAD GHAZALI">MUHAMMAD GHAZALI</h1>
+          <h1 class="hero-clean-title">MUHAMMAD GHAZALI</h1>
           <div class="cover-submeta">
-            <span>DIR. JEJE // SYSTEMS & CREATIVE</span>
+            <span>DIR. JEJE // SYSTEMS &amp; CREATIVE</span>
             <span class="blink-rec">● REC 2026</span>
             <span>SURABAYA, INDONESIA</span>
           </div>
@@ -87,7 +98,7 @@
           </div>
           <div class="dock-thumb" data-filter-mode="noir" data-sound="click" data-cursor="SCENE 02">
             <img src="assets/profile.jpg" alt="Scene 2" style="filter: grayscale(1) contrast(1.4);" />
-            <span>play</span>
+            <span>02</span>
           </div>
           <div class="dock-thumb" data-filter-mode="thermal" data-sound="click" data-cursor="SCENE 03">
             <img src="assets/profile.jpg" alt="Scene 3" style="filter: hue-rotate(320deg) saturate(2.5);" />

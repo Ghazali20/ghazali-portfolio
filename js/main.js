@@ -994,3 +994,219 @@ document.addEventListener('DOMContentLoaded', () => {
 
   applyLanguage(localStorage.getItem('ghazali_lang') || 'en');
 });
+
+// =========================================================
+// ZERO-SHIFT KINETIC TEXT SCRAMBLE EFFECT (.scramble-text)
+// =========================================================
+document.addEventListener('DOMContentLoaded', () => {
+  const scrambleChars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
+
+  function prepareScrambleElement(el) {
+    if (el.dataset.scramblePrepared === '1') return;
+    const originalText = (el.getAttribute('data-text') || el.textContent).trim();
+    if (!originalText) return;
+
+    el.setAttribute('data-text', originalText);
+    el.classList.add('scramble-locked');
+    el.innerHTML = `<span class="scramble-ghost">${originalText}</span><span class="scramble-live" aria-hidden="true">${originalText}</span>`;
+    el.dataset.scramblePrepared = '1';
+  }
+
+  function runScramble(el) {
+    if (!el) return;
+    prepareScrambleElement(el);
+    if (el.dataset.scrambling === '1') return;
+
+    const originalText = el.getAttribute('data-text');
+    const liveSpan = el.querySelector('.scramble-live');
+    if (!originalText || !liveSpan) return;
+
+    el.dataset.scrambling = '1';
+    let iteration = 0;
+    const totalLength = originalText.length;
+
+    const interval = setInterval(() => {
+      liveSpan.textContent = originalText
+        .split('')
+        .map((char, idx) => {
+          if (char === ' ') return ' ';
+          if (idx < iteration) return originalText[idx];
+          return scrambleChars[Math.floor(Math.random() * scrambleChars.length)];
+        })
+        .join('');
+
+      iteration += 0.48;
+      if (iteration >= totalLength) {
+        clearInterval(interval);
+        liveSpan.textContent = originalText;
+        el.dataset.scrambling = '0';
+      }
+    }, 24);
+  }
+
+  const scrambleElements = document.querySelectorAll('.scramble-text');
+  scrambleElements.forEach(prepareScrambleElement);
+
+  if ('IntersectionObserver' in window) {
+    const scrambleObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) runScramble(entry.target);
+        });
+      },
+      { threshold: 0.25 }
+    );
+
+    scrambleElements.forEach((el) => {
+      scrambleObserver.observe(el);
+      el.addEventListener('mouseenter', () => runScramble(el));
+    });
+  } else {
+    scrambleElements.forEach((el) => {
+      runScramble(el);
+      el.addEventListener('mouseenter', () => runScramble(el));
+    });
+  }
+});
+
+
+
+
+// =========================================================
+// MONOPO APERTURE OPENING & SUBTLE COVER PARALLAX
+// =========================================================
+document.addEventListener('DOMContentLoaded', () => {
+  const introEl = document.getElementById('monopo-intro');
+  const counterEl = document.getElementById('monopo-counter');
+  const fillEl = document.getElementById('monopo-meter-fill');
+
+  if (introEl && counterEl) {
+    let val = 0;
+    const timer = setInterval(() => {
+      val += Math.floor(Math.random() * 14) + 8;
+      if (val >= 100) {
+        val = 100;
+        counterEl.textContent = '100';
+        if (fillEl) fillEl.style.width = '100%';
+        clearInterval(timer);
+        setTimeout(() => {
+          introEl.classList.add('reveal');
+          document.body.classList.add('monopo-opened');
+        }, 320);
+      } else {
+        counterEl.textContent = String(val).padStart(3, '0');
+        if (fillEl) fillEl.style.width = val + '%';
+      }
+    }, 45);
+  } else {
+    document.body.classList.add('monopo-opened');
+  }
+
+  const coverSection = document.getElementById('cover');
+  const canvas = document.getElementById('hero-lusion-canvas');
+  const coverFrame = document.getElementById('cover-frame');
+  const coverTitle = document.getElementById('cover-title');
+
+  if (!coverSection || !canvas) return;
+  const ctx = canvas.getContext('2d');
+
+  let width = (canvas.width = coverSection.offsetWidth);
+  let height = (canvas.height = coverSection.offsetHeight);
+  const mouse = { x: width * 0.5, y: height * 0.5, targetX: width * 0.5, targetY: height * 0.5 };
+
+  window.addEventListener('resize', () => {
+    width = canvas.width = coverSection.offsetWidth;
+    height = canvas.height = coverSection.offsetHeight;
+  });
+
+  coverSection.addEventListener('mousemove', (e) => {
+    const rect = coverSection.getBoundingClientRect();
+    mouse.targetX = e.clientX - rect.left;
+    mouse.targetY = e.clientY - rect.top;
+  });
+
+  const particles = Array.from({ length: 32 }, () => ({
+    x: Math.random() * width,
+    y: Math.random() * height,
+    vx: (Math.random() - 0.5) * 0.18,
+    vy: -Math.random() * 0.28 - 0.05,
+    r: Math.random() * 1.4 + 0.4,
+    alpha: Math.random() * 0.35 + 0.1,
+    isCrimson: Math.random() > 0.6
+  }));
+
+  function animateCover() {
+    mouse.x += (mouse.targetX - mouse.x) * 0.08;
+    mouse.y += (mouse.targetY - mouse.y) * 0.08;
+
+    const normX = (mouse.x / Math.max(1, width)) - 0.5;
+    const normY = (mouse.y / Math.max(1, height)) - 0.5;
+
+    if (document.body.classList.contains('monopo-opened') && coverFrame) {
+      coverFrame.style.transform = `scale(1) translate3d(${(-normX * 15).toFixed(1)}px, ${(-normY * 11).toFixed(1)}px, 0)`;
+    }
+    if (coverTitle) {
+      coverTitle.style.transform = `translate3d(${(normX * 9).toFixed(1)}px, ${(normY * 7).toFixed(1)}px, 0)`;
+    }
+
+    ctx.clearRect(0, 0, width, height);
+    particles.forEach((p) => {
+      p.x += p.vx;
+      p.y += p.vy;
+      if (p.y < -10) { p.y = height + 10; p.x = Math.random() * width; }
+      if (p.x < -10) p.x = width + 10;
+      if (p.x > width + 10) p.x = -10;
+
+      ctx.beginPath();
+      ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+      ctx.fillStyle = p.isCrimson
+        ? `rgba(255, 45, 45, ${p.alpha})`
+        : `rgba(242, 239, 233, ${p.alpha * 0.6})`;
+      ctx.fill();
+    });
+
+    requestAnimationFrame(animateCover);
+  }
+
+  requestAnimationFrame(animateCover);
+});
+
+
+// =========================================================
+// MACOS FROSTED GLASS NAVBAR SCROLL STATE
+// =========================================================
+window.addEventListener('scroll', () => {
+  const nav = document.getElementById('main-navbar') || document.querySelector('.navbar');
+  if (!nav) return;
+  if (window.scrollY > 24) {
+    nav.classList.add('scrolled');
+  } else {
+    nav.classList.remove('scrolled');
+  }
+}, { passive: true });
+
+
+
+
+// =========================================================
+// UNIVERSAL ANCHOR NAVIGATION UNTUK SELURUH MENU NAVBAR
+// =========================================================
+document.addEventListener('click', (e) => {
+  const anchor = e.target.closest('.navbar a[href^="#"]');
+  if (!anchor) return;
+
+  const hash = anchor.getAttribute('href');
+  if (!hash || hash === '#') return;
+
+  const targetEl = document.querySelector(hash);
+  if (!targetEl) return;
+
+  e.preventDefault();
+  const offsetTop = targetEl.getBoundingClientRect().top + window.scrollY - 76;
+
+  if (window.lenis && typeof window.lenis.scrollTo === 'function') {
+    window.lenis.scrollTo(targetEl, { offset: -76 });
+  } else {
+    window.scrollTo({ top: Math.max(0, offsetTop), behavior: 'smooth' });
+  }
+});
