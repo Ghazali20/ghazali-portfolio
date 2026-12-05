@@ -288,18 +288,18 @@ document.addEventListener('DOMContentLoaded', () => {
   // 6. TANJIDOR BRAND AMBASSADOR HORIZONTAL INFINITE MARQUEE
   // =========================================================
   const baContents = [
-    { type: 'reel', title: 'Campus Tour & Student Life Vlog', desc: 'Exploring facilities, labs, and vibrant student spots at Telkom University Surabaya.', cover: 'assets/ba-01.jpg', url: 'https://www.instagram.com/tanjidor.telkomunivsby/' },
-    { type: 'reel', title: 'Information Systems Major POV', desc: 'A day in the life of an Information Systems student bridging coding and business.', cover: 'assets/ba-02.jpg', url: 'https://www.instagram.com/tanjidor.telkomunivsby/' },
-    { type: 'post', title: 'New Student Admission Guide', desc: 'Visual carousel highlighting registration tracks and scholarships for incoming freshmen.', cover: 'assets/ba-03.jpg', url: 'https://www.instagram.com/tanjidor.telkomunivsby/' },
-    { type: 'reel', title: 'PKKMB Dewangkara Maetala Recap', desc: 'High-energy behind-the-scenes reel capturing freshmen orientation highlights.', cover: 'assets/ba-04.jpg', url: 'https://www.instagram.com/tanjidor.telkomunivsby/' },
-    { type: 'reel', title: 'Out-of-Town Student Life in Surabaya', desc: 'Relatable storytelling for students moving from Sumatra and across Indonesia to Surabaya.', cover: 'assets/ba-05.jpg', url: 'https://www.instagram.com/tanjidor.telkomunivsby/' },
-    { type: 'post', title: 'Student Organizations & Communities', desc: 'Editorial spotlight on BEM, regional student associations, and campus clubs.', cover: 'assets/ba-06.jpg', url: 'https://www.instagram.com/tanjidor.telkomunivsby/' },
-    { type: 'reel', title: 'Tech & Design Workflow on Campus', desc: 'Short-form reel showcasing UI/UX prototyping and full-stack development projects.', cover: 'assets/ba-07.jpg', url: 'https://www.instagram.com/tanjidor.telkomunivsby/' },
-    { type: 'reel', title: 'Campus Festival & Event Teaser', desc: 'Dynamic promotional teaser for Telkom University Surabaya annual campus events.', cover: 'assets/ba-08.jpg', url: 'https://www.instagram.com/tanjidor.telkomunivsby/' },
-    { type: 'post', title: 'Tanjidor Ambassador Editorial', desc: 'Official Brand Ambassador visual campaign and student representation feature.', cover: 'assets/ba-09.jpg', url: 'https://www.instagram.com/tanjidor.telkomunivsby/' },
-    { type: 'reel', title: 'Study Spots & Ketintang Culinary', desc: 'Casual lifestyle reel covering favorite campus hangouts and local street food.', cover: 'assets/ba-10.jpg', url: 'https://www.instagram.com/tanjidor.telkomunivsby/' },
-    { type: 'reel', title: 'Q&A: Why Telkom University Surabaya?', desc: 'Answering prospective students questions on curriculum, internships, and career paths.', cover: 'assets/ba-11.jpg', url: 'https://www.instagram.com/tanjidor.telkomunivsby/' },
-    { type: 'post', title: '2026 Campus Milestone Highlights', desc: 'Curated visual recap of student achievements and national competitions.', cover: 'assets/ba-12.jpg', url: 'https://www.instagram.com/tanjidor.telkomunivsby/' }
+    { type: 'reel', cover: 'assets/ba-01.jpg', title: 'Tanjidor Campus Campaign #01', desc: 'Konten video reels promosi & kehidupan mahasiswa Telkom University Surabaya.', url: 'https://www.instagram.com/reel/DfW52U9NfEp/' },
+    { type: 'reel', cover: 'assets/ba-02.jpg', title: 'Tanjidor Campus Campaign #02', desc: 'Storytelling visual seputar aktivitas akademik dan lingkungan kampus.', url: 'https://www.instagram.com/reel/Dey5UDItr3a/' },
+    { type: 'post', cover: 'assets/ba-03.jpg', title: 'Official Ambassador Showcase #03', desc: 'Publikasi visual dan dokumentasi kegiatan resmi Brand Ambassador.', url: 'https://www.instagram.com/p/DerKTJbgcVc/' },
+    { type: 'reel', cover: 'assets/ba-04.jpg', title: 'Student Life Highlight #04', desc: 'Reels kreatif memperkenalkan fasilitas dan kultur inovasi di Tel-U Surabaya.', url: 'https://www.instagram.com/reel/DealCsWgbv3/' },
+    { type: 'post', cover: 'assets/ba-05.jpg', title: 'Campus Event Documentation #05', desc: 'Liputan foto dan narasi promosi agenda kampus bersama tim Tanjidor.', url: 'https://www.instagram.com/p/DdqqhJjAUgJ/' },
+    { type: 'post', cover: 'assets/ba-06.jpg', title: 'Tanjidor Visual Series #06', desc: 'Konten feed informatif untuk calon mahasiswa baru Telkom University Surabaya.', url: 'https://www.instagram.com/p/Dbarh_JARjd/' },
+    { type: 'post', cover: 'assets/ba-07.jpg', title: 'Ambassador Spotlight #07', desc: 'Publikasi kolaborasi kreatif dan representasi mahasiswa berprestasi.', url: 'https://www.instagram.com/p/DaMp6lFAX7X/' },
+    { type: 'reel', cover: 'assets/ba-08.jpg', title: 'Creative Campus Reels #08', desc: 'Video singkat interaktif dengan pendekatan editing dinamis.', url: 'https://www.instagram.com/reel/DZJwBlehMuR/' },
+    { type: 'reel', cover: 'assets/ba-09.jpg', title: 'Tanjidor Story & Insight #09', desc: 'Berbagi pengalaman kuliah di Sistem Informasi Telkom University Surabaya.', url: 'https://www.instagram.com/reel/DYkHdf4BwxT/' },
+    { type: 'reel', cover: 'assets/ba-10.jpg', title: 'Campus Vibe & Energy #10', desc: 'Konten reels bertempo cepat menampilkan semangat kolaborasi mahasiswa.', url: 'https://www.instagram.com/reel/DYd3fhJBABU/' },
+    { type: 'reel', cover: 'assets/ba-11.jpg', title: 'Tanjidor Activation Reels #11', desc: 'Video promosi event kampus dan ajakan partisipasi mahasiswa.', url: 'https://www.instagram.com/reel/DXbs3uLgdCD/' },
+    { type: 'post', cover: 'assets/ba-12.jpg', title: 'Tanjidor Milestone Post #12', desc: 'Dokumentasi momen penting dalam perjalanan Brand Ambassador 2026.', url: 'https://www.instagram.com/p/DTj-eaIAUzn/' }
   ];
 
   const baGrid = document.getElementById('ba-grid');
@@ -1210,3 +1210,128 @@ document.addEventListener('click', (e) => {
     window.scrollTo({ top: Math.max(0, offsetTop), behavior: 'smooth' });
   }
 });
+
+window.addEventListener('load', () => {
+  const coverSection = document.getElementById('cover') || document.querySelector('.bessinski-cover');
+  if (coverSection && window.THREE && !document.getElementById('webgl-3d-hero-canvas')) {
+    const canvas = document.createElement('canvas');
+    canvas.id = 'webgl-3d-hero-canvas';
+    coverSection.prepend(canvas);
+    const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true });
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    renderer.setSize(coverSection.offsetWidth, coverSection.offsetHeight);
+    const scene = new THREE.Scene();
+    const camera = new THREE.PerspectiveCamera(45, coverSection.offsetWidth / Math.max(1, coverSection.offsetHeight), 0.1, 100);
+    camera.position.z = 7.5;
+    const group = new THREE.Group();
+    scene.add(group);
+    const coreMesh = new THREE.Mesh(new THREE.IcosahedronGeometry(2.15, 1), new THREE.MeshBasicMaterial({ color: 0xe50914, wireframe: true, transparent: true, opacity: 0.28 }));
+    const innerMesh = new THREE.Mesh(new THREE.OctahedronGeometry(1.25, 0), new THREE.MeshBasicMaterial({ color: 0xff3b3b, wireframe: true, transparent: true, opacity: 0.42 }));
+    const ring1 = new THREE.Mesh(new THREE.TorusGeometry(3.1, 0.014, 12, 100), new THREE.MeshBasicMaterial({ color: 0xff2a2a, transparent: true, opacity: 0.35 }));
+    ring1.rotation.set(Math.PI * 0.34, Math.PI * 0.18, 0);
+    const ring2 = new THREE.Mesh(new THREE.TorusGeometry(3.65, 0.01, 12, 100), new THREE.MeshBasicMaterial({ color: 0xf2efe9, transparent: true, opacity: 0.16 }));
+    ring2.rotation.set(-Math.PI * 0.28, -Math.PI * 0.22, 0);
+    group.add(coreMesh, innerMesh, ring1, ring2);
+    const starCount = window.innerWidth < 768 ? 140 : 280;
+    const starPos = new Float32Array(starCount * 3);
+    for (let i = 0; i < starCount * 3; i++) starPos[i] = (Math.random() - 0.5) * 18;
+    const starGeo = new THREE.BufferGeometry();
+    starGeo.setAttribute('position', new THREE.BufferAttribute(starPos, 3));
+    const stars = new THREE.Points(starGeo, new THREE.PointsMaterial({ color: 0xff4d4d, size: 0.045, transparent: true, opacity: 0.65 }));
+    scene.add(stars);
+    let mx = 0, my = 0;
+    window.addEventListener('mousemove', (e) => { mx = (e.clientX / window.innerWidth - 0.5) * 2; my = (e.clientY / window.innerHeight - 0.5) * 2; }, { passive: true });
+    window.addEventListener('resize', () => {
+      camera.aspect = coverSection.offsetWidth / Math.max(1, coverSection.offsetHeight);
+      camera.updateProjectionMatrix();
+      renderer.setSize(coverSection.offsetWidth, coverSection.offsetHeight);
+    });
+    const animate3D = () => {
+      const sr = Math.min(1.5, window.scrollY / Math.max(1, window.innerHeight));
+      coreMesh.rotation.y += 0.0035 + sr * 0.012;
+      coreMesh.rotation.x += 0.002;
+      innerMesh.rotation.y -= 0.006;
+      ring1.rotation.z += 0.0045;
+      ring2.rotation.z -= 0.003;
+      stars.rotation.y += 0.0008;
+      group.rotation.y += (mx * 0.45 - group.rotation.y) * 0.05;
+      group.rotation.x += (-my * 0.35 - group.rotation.x) * 0.05;
+      camera.position.z = 7.5 - sr * 2.2;
+      if (window.scrollY < window.innerHeight * 1.4) renderer.render(scene, camera);
+      requestAnimationFrame(animate3D);
+    };
+    animate3D();
+  }
+
+  const card = document.getElementById('staff-pass-card');
+  const lanyard = document.querySelector('.lanyard-svg');
+  if (card && card.dataset.exact3d !== '1') {
+    card.dataset.exact3d = '1';
+    let dragging = false, hovering = false, rubbing = false;
+    let sx = 0, sy = 0, tx = 0, ty = 0, cx = 0, cy = 0, trx = 0, try_ = 0, crx = 0, cry = 0, phase = 0;
+    card.addEventListener('pointermove', (e) => {
+      const r = card.getBoundingClientRect();
+      const px = e.clientX - r.left, py = e.clientY - r.top;
+      card.style.setProperty('--card-gx', px + 'px');
+      card.style.setProperty('--card-gy', py + 'px');
+      card.style.setProperty('--card-gop', '0.9');
+      rubbing = Boolean(e.target.closest('#heat-photo-wrap'));
+      if (dragging) {
+        tx = Math.max(-85, Math.min(85, e.clientX - sx));
+        ty = Math.max(-60, Math.min(60, e.clientY - sy));
+        try_ = tx * 0.28; trx = -ty * 0.28;
+      } else {
+        const nx = (px - r.width / 2) / Math.max(1, r.width / 2);
+        const ny = (py - r.height / 2) / Math.max(1, r.height / 2);
+        const f = rubbing ? 0 : 15;
+        try_ = Math.max(-18, Math.min(18, nx * f));
+        trx = Math.max(-18, Math.min(18, -ny * f));
+      }
+    });
+    card.addEventListener('pointerenter', () => { hovering = true; });
+    card.addEventListener('pointerdown', (e) => {
+      if (e.target.closest('#heat-photo-wrap') || e.target.closest('button') || e.target.closest('a')) return;
+      dragging = true; sx = e.clientX - tx; sy = e.clientY - ty;
+      card.setPointerCapture(e.pointerId);
+    });
+    const release = () => { dragging = false; tx = 0; ty = 0; trx = 0; try_ = 0; card.style.setProperty('--card-gop', '0.35'); };
+    card.addEventListener('pointerup', release);
+    card.addEventListener('pointercancel', release);
+    card.addEventListener('pointerleave', () => { hovering = false; rubbing = false; if (!dragging) release(); });
+    const tick = () => {
+      phase += 0.038;
+      const sway = (dragging || rubbing) ? 0 : (hovering ? 0.7 : 1);
+      const idleZ = Math.sin(phase) * 2.4 * sway;
+      const idleY = Math.cos(phase * 0.85) * 3.2 * sway;
+      cx += (tx - cx) * 0.14; cy += (ty - cy) * 0.14;
+      crx += (trx - crx) * 0.14; cry += (try_ - cry) * 0.14;
+      const totalZ = cx * 0.11 + idleZ, totalY = cy + idleY;
+      card.style.setProperty('transform', 'perspective(1200px) translate3d(' + cx.toFixed(1) + 'px, ' + totalY.toFixed(1) + 'px, 0) rotateX(' + crx.toFixed(2) + 'deg) rotateY(' + cry.toFixed(2) + 'deg) rotateZ(' + totalZ.toFixed(2) + 'deg)', 'important');
+      if (lanyard) lanyard.style.setProperty('transform', 'translate3d(' + (cx * 0.35).toFixed(1) + 'px, 0, 0) rotateZ(' + (-totalZ * 0.7).toFixed(2) + 'deg) scaleY(' + (1 + cy * 0.0025).toFixed(3) + ')', 'important');
+      requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  }
+
+  document.querySelectorAll('#creative-vault article, #creative-vault .stack-card, #repo-grid > *, #ba-grid > *, #off-duty .bento-card').forEach((c) => {
+    if (c.id === 'staff-pass-card') return;
+    c.classList.add('card-3d-tilt');
+    c.addEventListener('mousemove', (e) => {
+      const r = c.getBoundingClientRect();
+      const x = e.clientX - r.left, y = e.clientY - r.top;
+      const rx = (((y - r.height / 2) / Math.max(1, r.height / 2)) * -5.5).toFixed(2);
+      const ry = (((x - r.width / 2) / Math.max(1, r.width / 2)) * 5.5).toFixed(2);
+      c.style.setProperty('--spot-x', x + 'px');
+      c.style.setProperty('--spot-y', y + 'px');
+      c.style.transform = 'perspective(900px) rotateX(' + rx + 'deg) rotateY(' + ry + 'deg) translateY(-4px)';
+    });
+    c.addEventListener('mouseleave', () => { c.style.transform = ''; });
+  });
+});
+
+window.addEventListener("load",()=>{const w=document.getElementById("heat-photo-wrap"),c=document.getElementById("staff-pass-card");if(w&&c){w.addEventListener("pointerenter",()=>{c.dataset.rubLock="1"});w.addEventListener("pointerleave",()=>{delete c.dataset.rubLock});const o=c.style.setProperty.bind(c.style);c.style.setProperty=(p,v,pr)=>{if(p==="transform"&&c.dataset.rubLock==="1"){o(p,"perspective(1200px) translate3d(0px,0px,0) rotateX(0deg) rotateY(0deg) rotateZ(0deg)","important");return;}o(p,v,pr);};}});
+window.addEventListener("load",()=>{const d=document.querySelector(".cursor-dot"),p=document.querySelector(".cursor-pill");if(d&&p){document.addEventListener("mousemove",(e)=>{d.style.left=e.clientX+"px";d.style.top=e.clientY+"px";p.style.left=e.clientX+"px";p.style.top=(e.clientY-26)+"px";const t=e.target.closest("[data-cursor]");if(t){p.textContent=t.getAttribute("data-cursor");p.classList.add("active");}else{p.classList.remove("active");}},{passive:true});}});
+window.addEventListener("load",()=>{let d=document.querySelector(".cursor-dot"),p=document.querySelector(".cursor-pill");if(!d){d=document.createElement("div");d.className="cursor-dot";document.body.appendChild(d);}if(!p){p=document.createElement("div");p.className="cursor-pill";document.body.appendChild(p);}Object.assign(d.style,{position:"fixed",width:"8px",height:"8px",borderRadius:"50%",background:"#ff2a2a",boxShadow:"0 0 12px #ff2a2a",pointerEvents:"none",zIndex:"999999",transform:"translate(-50%,-50%)",display:"block"});Object.assign(p.style,{position:"fixed",padding:"4px 10px",borderRadius:"999px",background:"rgba(15,15,20,0.92)",border:"1px solid rgba(255,42,42,0.55)",color:"#f5f3ee",fontSize:"10px",fontFamily:"monospace",letterSpacing:"0.14em",pointerEvents:"none",zIndex:"999999",transform:"translate(-50%,-150%)",transition:"opacity 0.15s ease",opacity:"0",whiteSpace:"nowrap"});document.addEventListener("mousemove",(e)=>{d.style.left=e.clientX+"px";d.style.top=e.clientY+"px";p.style.left=e.clientX+"px";p.style.top=e.clientY+"px";const t=e.target.closest("[data-cursor]");if(t){p.textContent=t.getAttribute("data-cursor");p.classList.add("active");p.style.setProperty("opacity","1","important");p.style.setProperty("display","block","important");}else{p.classList.remove("active");p.style.setProperty("opacity","0","important");}},{passive:true});});
+window.addEventListener("load",()=>{document.querySelectorAll(".hobby-slideshow").forEach((box)=>{box.addEventListener("click",(e)=>{const activeImg=box.querySelector("img.active")||box.querySelector("img");const modal=document.getElementById("lightbox-modal")||document.querySelector(".lightbox-modal,[id*=lightbox]");const modalImg=modal&&modal.querySelector("img");const modalCap=modal&&modal.querySelector("[id*=caption],.lightbox-caption,p,span");if(activeImg&&modal&&modalImg){e.stopPropagation();modalImg.src=activeImg.src;if(modalCap)modalCap.textContent=box.getAttribute("data-caption")||activeImg.alt||"";modal.classList.add("active","open");modal.style.display="flex";modal.style.opacity="1";modal.style.pointerEvents="auto";}});});});
+window.addEventListener("load",()=>{document.querySelectorAll(".hobby-slideshow").forEach((box)=>{box.style.cursor="zoom-in";box.addEventListener("click",(e)=>{e.stopImmediatePropagation();const imgs=Array.from(box.querySelectorAll("img"));let targetImg=imgs.find(im=>im.classList.contains("active")||getComputedStyle(im).opacity==="1"&&getComputedStyle(im).display!=="none")||imgs[0];let src=targetImg?targetImg.src:"";if(!src){const bgEl=[box,...box.querySelectorAll("*")].find(el=>getComputedStyle(el).backgroundImage&&getComputedStyle(el).backgroundImage!=="none");if(bgEl)src=getComputedStyle(bgEl).backgroundImage.replace(/^url\(["']?|["']?\)$/g,"");}if(!src)return;const cap=box.getAttribute("data-caption")||(targetImg&&targetImg.alt)||"";const existingModal=document.querySelector("#lightbox,#lightbox-modal,.lightbox,.media-lightbox,[id*=lightbox]");if(existingModal){const mImg=existingModal.querySelector("img");const mCap=existingModal.querySelector("p,figcaption,[id*=caption],[class*=caption]");if(mImg)mImg.src=src;if(mCap)mCap.textContent=cap;existingModal.classList.add("active","open","show");existingModal.style.display="flex";existingModal.style.opacity="1";existingModal.style.visibility="visible";existingModal.style.pointerEvents="auto";}else{let ov=document.getElementById("ghazali-zoom-overlay");if(!ov){ov=document.createElement("div");ov.id="ghazali-zoom-overlay";Object.assign(ov.style,{position:"fixed",inset:"0",background:"rgba(5,5,8,0.92)",backdropFilter:"blur(10px)",display:"flex",flexDirection:"column",alignItems:"center",justifyContent:"center",zIndex:"999998",padding:"24px",cursor:"zoom-out"});ov.innerHTML="<img style=\"max-width:90vw;max-height:80vh;border-radius:12px;border:1px solid rgba(255,42,42,0.45);box-shadow:0 24px 60px rgba(0,0,0,0.85);object-fit:contain\"><p style=\"margin-top:14px;color:#f4f2ed;font-family:monospace;font-size:12px;letter-spacing:0.08em;text-align:center\"></p>";ov.addEventListener("click",()=>ov.style.display="none");document.body.appendChild(ov);}ov.querySelector("img").src=src;ov.querySelector("p").textContent=cap;ov.style.display="flex";}},true);});});
+window.addEventListener("load",()=>{const syncRepoIdx=()=>{document.querySelectorAll("#repo-grid > *").forEach((el,i)=>el.style.setProperty("--repo-idx",i));};syncRepoIdx();setTimeout(syncRepoIdx,800);});
